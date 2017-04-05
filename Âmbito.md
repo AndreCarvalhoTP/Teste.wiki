@@ -1,0 +1,1 @@
+Aqui pode-se definir o âmbito do projecto fazendo a sua estruturação por funcionalidades/entregáveis.
